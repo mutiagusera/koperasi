@@ -1,0 +1,13 @@
+{
+  "name": "Koperasi PT. Cemaru Lestari",
+  "short_name": "GUSERA",
+  "start_url": "/warung/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
